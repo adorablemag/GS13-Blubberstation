@@ -86,7 +86,7 @@
  * ```byond
  * . = list()
  * .["small"] = "It is a small item."
- * .["fireproof"] = "It is made of fire-retardant materials."
+ * .["fireproof"] = "It is made of fire-resistant materials."
  * .["and conductive"] = "It's made of conductive materials and whatnot. Blah blah blah." // having "and " in the end tag's main text/key works too!
  * ```
  * will result in
@@ -110,7 +110,7 @@
 		if(resistance_flags & FREEZE_PROOF)
 			.["freeze-proof"] = "It is made of cold-resistant materials."
 		if(resistance_flags & FIRE_PROOF)
-			.["fire-proof"] = "It is made of fire-retardant materials."
+			.["fire-proof"] = "It is made of fire-resistant materials."
 		if(resistance_flags & SHUTTLE_CRUSH_PROOF)
 			.["crush-proof"] = "It is extremely solid. It should be able to withstand being run over by a shuttle!"
 		if(resistance_flags & BOMB_PROOF)

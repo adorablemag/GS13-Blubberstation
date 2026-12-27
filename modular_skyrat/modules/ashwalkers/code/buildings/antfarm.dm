@@ -24,6 +24,7 @@
 		/obj/item/stack/ore/gold = 20,
 		/obj/item/stack/ore/calorite = 20,
 		/obj/item/stack/ore/bluespace_crystal = 20,
+		/obj/item/stack/ore/diamond = 20,
 	)
 	// The cooldown between each worm "breeding"
 	COOLDOWN_DECLARE(ant_timer)

@@ -24,12 +24,12 @@
 		"some risky housing market outcomes",\
 		"the B.E.P.I.S. team's untimely downfall",\
 		"speculative TerraGov grants backfiring",\
-		"greatly exaggerated reports of Nanotrasen accountancy personnel being \"laid off\"",\
-		"a \"great investment\" into \"non-fungible tokens\" by a \"moron\"",\
+		"greatly exaggerated reports of GATO accountancy personnel being \"laid off\"",\
+		"a \"great investment\" into \"non-fungible tokens\" by a \"total loser\"",\
 		"a number of raids from Tiger Cooperative agents",\
 		"supply chain shortages",\
-		"the \"Nanotrasen+\" social media network's untimely downfall",\
-		"the \"Nanotrasen+\" social media network's unfortunate success",\
+		"the \"GATO+\" social media network's untimely downfall",\
+		"the \"GATO\" social media network's unfortunate success",\
 		"uhh, bad luck, we guess"
 	)
 	var/reason = pick(poss_reasons)

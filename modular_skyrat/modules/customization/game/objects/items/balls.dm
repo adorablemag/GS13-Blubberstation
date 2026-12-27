@@ -41,7 +41,7 @@
 
 /obj/item/toy/tennis/yellow	//because yellow is hot I guess
 	name = "yellow tennis ball"
-	desc = "A yellow tennis ball. It seems to have a flame-retardant coating."
+	desc = "A yellow tennis ball. It seems to have a flame-resistant coating."
 	icon_state = "tennis_yellow"
 	worn_icon_state = "tennis_yellow"
 	inhand_icon_state = "tennis_yellow"

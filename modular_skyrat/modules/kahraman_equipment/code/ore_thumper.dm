@@ -56,7 +56,7 @@ GLOBAL_VAR_INIT(next_thumper_quake, 0)
 	desc = "A frame with a heavy block of metal suspended atop a pipe. Must be deployed outdoors and given a \
 		wired power connection. Forces pressurized gas deep into the ground, driving buried ore to the surface. \
 		Resonance with the surrounding bedrock is critical to the device's operation. Nearby ore thumpers couple \
-		through their seismic pulses, aggressively advancing or retarding their cadence until their drive cycles \
+		through their seismic pulses, aggressively speeding up or slowing down their cadence until their drive cycles \
 		fall into phase."
 	icon = 'modular_skyrat/modules/kahraman_equipment/icons/ore_thumper.dmi'
 	icon_state = "thumper_idle"
