@@ -6527,6 +6527,7 @@
 /area/lavaland/underground/xenoarch/caloriteresearch)
 "eyK" = (
 /obj/machinery/light/directional/west,
+/obj/structure/cable,
 /obj/effect/turf_decal/trimline/yellow/filled/line{
 	dir = 8
 	},
@@ -10340,9 +10341,7 @@
 	pixel_x = -29;
 	pixel_y = 0
 	},
-/obj/machinery/vending/hydroseeds{
-	all_products_free = 0
-	},
+/obj/machinery/vending/hydroseeds,
 /obj/machinery/camera/directional/west,
 /obj/effect/turf_decal/trimline/purple/line{
 	dir = 4
@@ -26283,9 +26282,7 @@
 /obj/effect/turf_decal/trimline/purple/line{
 	dir = 6
 	},
-/obj/machinery/vending/hydronutrients{
-	all_products_free = 0
-	},
+/obj/machinery/vending/hydronutrients,
 /obj/effect/turf_decal/bot{
 	dir = 1
 	},
