@@ -1749,7 +1749,9 @@
 /area/lavaland/underground/xenoarch/caloriteresearch)
 "bhv" = (
 /obj/effect/turf_decal/siding/dark,
-/turf/open/floor/iron/dark/small,
+/obj/structure/cable,
+/obj/machinery/power/rtg/advanced,
+/turf/open/floor/circuit/green,
 /area/xenoarch/lavaland/eng)
 "bhP" = (
 /obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
@@ -7485,7 +7487,9 @@
 /obj/effect/turf_decal/siding/dark/inner_corner{
 	dir = 4
 	},
-/turf/open/floor/iron/dark/small,
+/obj/machinery/power/rtg/advanced,
+/obj/structure/cable,
+/turf/open/floor/circuit/green,
 /area/xenoarch/lavaland/eng)
 "fnv" = (
 /obj/effect/turf_decal/stripes/line{
@@ -8780,6 +8784,20 @@
 /obj/effect/turf_decal/box/white,
 /turf/open/floor/iron,
 /area/lavaland/underground/xenoarch/caloriteresearch)
+"giA" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/machinery/atmospherics/pipe/smart/manifold4w/supply/hidden/layer4,
+/obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
+	dir = 8
+	},
+/obj/effect/turf_decal/trimline/tram/filled/line,
+/obj/machinery/vending/wardrobe/sec_wardrobe,
+/turf/open/floor/iron/edge{
+	dir = 1
+	},
+/area/xenoarch/lavaland/public)
 "giD" = (
 /obj/structure/disposalpipe/segment{
 	dir = 5
@@ -12548,12 +12566,8 @@
 /obj/effect/turf_decal/tile/red{
 	dir = 8
 	},
-/obj/structure/table,
-/obj/item/storage/fancy/large_donut_box{
-	pixel_y = 11;
-	pixel_x = -8
-	},
 /obj/structure/window/reinforced/spawner/directional/east,
+/obj/structure/closet/secure_closet/security,
 /turf/open/floor/iron/dark,
 /area/xenoarch/lavaland/sec)
 "iLW" = (
@@ -13366,7 +13380,9 @@
 /obj/effect/turf_decal/siding/dark/inner_corner{
 	dir = 1
 	},
-/turf/open/floor/iron/dark/small,
+/obj/machinery/power/rtg/advanced,
+/obj/structure/cable,
+/turf/open/floor/circuit/green,
 /area/xenoarch/lavaland/eng)
 "jrV" = (
 /obj/effect/turf_decal/stripes/line{
@@ -21758,6 +21774,7 @@
 /obj/effect/turf_decal/trimline/yellow/filled/line{
 	dir = 6
 	},
+/obj/machinery/vending/tool/super,
 /turf/open/floor/iron,
 /area/xenoarch/lavaland/eng)
 "oVx" = (
@@ -24149,6 +24166,10 @@
 /obj/machinery/camera/directional/east,
 /obj/machinery/atmospherics/components/unary/vent_pump/on/layer4{
 	dir = 1
+	},
+/obj/item/storage/fancy/large_donut_box{
+	pixel_y = 11;
+	pixel_x = -8
 	},
 /turf/open/floor/iron/dark,
 /area/xenoarch/lavaland/sec)
@@ -108093,7 +108114,7 @@ ewp
 kaU
 tNq
 lnT
-hxY
+giA
 iUI
 sFm
 lsT
