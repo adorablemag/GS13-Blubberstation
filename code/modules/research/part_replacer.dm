@@ -176,13 +176,15 @@
 		new /obj/item/stack/cable_coil/thirty(src)
 
 /obj/item/storage/part_replacer/bluespace/AdminDebugX/PopulateContents()
-	for(var/i in 1 to 400)
+	for(var/i in 1 to 800)
 		new /obj/item/stock_parts/capacitor/quadratic(src)
 		new /obj/item/stock_parts/scanning_module/triphasic(src)
 		new /obj/item/stock_parts/servo/femto(src)
 		new /obj/item/stock_parts/micro_laser/quadultra(src)
 		new /obj/item/stock_parts/matter_bin/bluespace(src)
 		new /obj/item/stock_parts/power_store/cell/bluespace(src)
+		new /obj/item/stock_parts/power_store/battery/bluespace(src)
+		new /obj/item/reagent_containers/cup/beaker/bluespace(src)
 		new /obj/item/stack/cable_coil/thirty(src)
 
 //used in a cargo crate
