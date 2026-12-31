@@ -31045,6 +31045,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 6
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/smooth_large,
 /area/station/engineering/engine_smes)
 "cfa" = (
@@ -35975,6 +35976,7 @@
 /area/station/engineering/supermatter/engine)
 "cEz" = (
 /obj/structure/cable,
+/obj/machinery/power/energy_accumulator/grounding_rod/anchored,
 /turf/open/floor/engine,
 /area/station/engineering/supermatter/engine)
 "cEA" = (
@@ -39436,6 +39438,7 @@
 /obj/machinery/camera/directional/south{
 	c_tag = "Engineering Supermatter Fore"
 	},
+/obj/structure/girder,
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/emitter)
 "dJo" = (
@@ -43099,6 +43102,7 @@
 /obj/machinery/atmospherics/pipe/smart/manifold4w/scrubbers/hidden/layer2{
 	dir = 4
 	},
+/obj/structure/cable,
 /turf/open/floor/iron/dark,
 /area/station/engineering/supermatter/emitter)
 "ftd" = (
@@ -60400,10 +60404,6 @@
 /obj/structure/window/spawner/directional/south,
 /turf/open/floor/wood/tile,
 /area/station/hallway/secondary/entry)
-"noK" = (
-/obj/structure/girder,
-/turf/open/floor/iron/dark,
-/area/station/engineering/supermatter/emitter)
 "noN" = (
 /obj/structure/marker_beacon/violet,
 /obj/structure/disposalpipe/segment{
@@ -64118,6 +64118,7 @@
 /area/station/maintenance/abandon_cafeteria)
 "oYm" = (
 /obj/item/radio/intercom/directional/south,
+/obj/structure/cable,
 /turf/open/floor/plating,
 /area/station/engineering/supermatter/emitter)
 "oYv" = (
@@ -74971,14 +74972,10 @@
 /turf/open/floor/iron/dark,
 /area/station/security/courtroom)
 "tKD" = (
+/obj/effect/spawner/structure/window/reinforced/plasma,
 /obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible{
-	dir = 4
-	},
-/obj/structure/window/reinforced/plasma/spawner/directional/west,
-/obj/machinery/power/energy_accumulator/grounding_rod/anchored,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
+/turf/open/floor/plating,
+/area/station/engineering/supermatter/emitter)
 "tKG" = (
 /obj/machinery/door/airlock/research{
 	name = "Firing Range"
@@ -82699,15 +82696,6 @@
 	},
 /turf/open/floor/iron/dark/smooth_large,
 /area/station/security/checkpoint/escape)
-"xgZ" = (
-/obj/structure/cable,
-/obj/machinery/atmospherics/pipe/smart/manifold4w/general/visible{
-	dir = 8
-	},
-/obj/structure/window/reinforced/plasma/spawner/directional/east,
-/obj/machinery/power/energy_accumulator/grounding_rod/anchored,
-/turf/open/floor/engine,
-/area/station/engineering/supermatter/engine)
 "xha" = (
 /obj/machinery/button/door/directional/north{
 	id = "rndbreak";
@@ -113252,7 +113240,7 @@ cFK
 cGe
 cGv
 cGI
-cGS
+ciZ
 biL
 ciZ
 ciZ
@@ -113508,8 +113496,8 @@ cMD
 cFL
 cGf
 kQq
-owQ
-ciZ
+tKD
+cGS
 cGS
 cAu
 cAu
@@ -113759,7 +113747,7 @@ cqD
 cMD
 crs
 ebz
-xgZ
+ebz
 kIM
 cMD
 cFM
@@ -114283,7 +114271,7 @@ owQ
 cGV
 vWK
 cGV
-noK
+vWK
 dJk
 jOO
 xzh
@@ -114787,7 +114775,7 @@ cMD
 cAP
 crv
 kBj
-tKD
+kBj
 woP
 cMD
 cFM
@@ -115051,11 +115039,11 @@ cFR
 cSJ
 kQq
 owQ
-ciZ
+cGS
 cGS
 cHj
 cGS
-ciZ
+cGS
 jOO
 xzh
 bJc
@@ -115309,7 +115297,7 @@ rKU
 mBv
 cGI
 cGS
-cGS
+ciZ
 ciZ
 ciZ
 oDF
