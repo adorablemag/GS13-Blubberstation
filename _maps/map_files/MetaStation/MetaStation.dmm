@@ -19385,6 +19385,13 @@
 /obj/item/storage/box/prisoner,
 /turf/open/floor/iron,
 /area/station/security/execution/transfer)
+"gCF" = (
+/obj/effect/turf_decal/trimline/blue/filled/line{
+	dir = 1
+	},
+/obj/structure/closet/secure_closet/paramedic,
+/turf/open/floor/iron/white,
+/area/station/medical/office)
 "gCT" = (
 /obj/structure/cable,
 /obj/structure/disposalpipe/segment{
@@ -24665,6 +24672,7 @@
 /area/station/engineering/atmos)
 "irL" = (
 /obj/effect/turf_decal/trimline/blue/filled/line,
+/obj/machinery/suit_storage_unit/medical,
 /turf/open/floor/iron/white,
 /area/station/medical/office)
 "irQ" = (
@@ -48336,6 +48344,10 @@
 /obj/effect/turf_decal/stripes/corner,
 /turf/open/floor/iron,
 /area/station/cargo/warehouse)
+"qpc" = (
+/obj/structure/closet/secure_closet/paramedic,
+/turf/open/floor/iron/dark,
+/area/station/medical/storage)
 "qph" = (
 /obj/effect/decal/cleanable/blood/old,
 /obj/effect/spawner/random/medical/patient_stretcher,
@@ -92656,7 +92668,7 @@ vun
 kcZ
 dMN
 ejg
-ehX
+qpc
 jei
 vun
 rtX
@@ -95207,7 +95219,7 @@ htd
 tAG
 gDv
 oNP
-iPM
+gCF
 eRX
 oYp
 wOz
