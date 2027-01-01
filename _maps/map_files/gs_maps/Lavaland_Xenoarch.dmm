@@ -10986,6 +10986,7 @@
 /obj/effect/turf_decal/trimline/blue/corner{
 	dir = 1
 	},
+/obj/structure/closet/secure_closet/paramedic,
 /turf/open/floor/iron/white,
 /area/xenoarch/lavaland/med)
 "hIa" = (
@@ -26170,6 +26171,7 @@
 /turf/open/floor/plating,
 /area/lavaland/underground/xenoarch/donut_factory)
 "sct" = (
+/obj/machinery/suit_storage_unit/medical,
 /turf/open/floor/iron/white/smooth_edge{
 	dir = 8
 	},
