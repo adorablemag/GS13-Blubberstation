@@ -186,6 +186,7 @@
 		new /obj/item/stock_parts/power_store/battery/bluespace(src)
 		new /obj/item/reagent_containers/cup/beaker/bluespace(src)
 		new /obj/item/stack/cable_coil/thirty(src)
+		new /obj/item/stack/sheet/plastitaniumglass/fifty(src)
 
 //used in a cargo crate
 /obj/item/storage/part_replacer/cargo/PopulateContents()
