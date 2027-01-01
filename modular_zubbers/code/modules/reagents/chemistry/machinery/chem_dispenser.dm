@@ -25,6 +25,8 @@
 		/datum/reagent/medicine/mine_salve,
 		/datum/reagent/medicine/mutadone,
 		/datum/reagent/toxin,
+		/datum/reagent/silver, //XMP ADDON - Au and Ag added for the sake of ease of use.
+		/datum/reagent/gold,
 	)
 
 /obj/machinery/chem_dispenser/drinks
