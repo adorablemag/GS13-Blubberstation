@@ -102,6 +102,7 @@
 		/obj/item/instrument/musicalmoth = 1,
 		/obj/item/gun/ballistic/revolver/russian = 1, //the most dangerous game
 		/obj/item/skillchip/acrobatics = 1,
+		/obj/item/skillchip/self_surgery = 6,
 	)
 	premium = list(
 		/obj/item/disk/holodisk = 5,
